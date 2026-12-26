@@ -1,21 +1,21 @@
 # DONT TOUCH IT
 
 SERVER_CONFIG = {
-    "new_name": "NUKED BY RAJ DXDDY",  
+    "new_name": "NUKED BY NOCTYX",  
     "new_description": "FUXKED",  
 }
 
 WEBHOOK_CONFIG = {
-    "default_name": "WIZZED BY RAJ DXDDY",   
+    "default_name": "WIZZED BY NOCTYX DXDDY",   
 }
 
 
 AUTO_RAID_CONFIG = {
     'num_channels': 50,  
     'channel_type': 'text',   
-    'channel_name': 'NUKED BY RAJ x Shakti  JIJA',  
+    'channel_name': 'NUKED BY NOCTYX X RAGE',  
     'num_messages': 450,   
-    'message_content': '# WIZZED BY RAJ x DEV JIJA https://discord.gg/f4v66cRB  @everyone @here' 
+    'message_content': '# WIZZED BY NOCTYX X RAGE https://discord.gg/QmPFdu6wEM @everyone @here' 
 }
 
 NO_BAN_KICK_ID = {
@@ -31,11 +31,11 @@ EMBED_CONFIG = {
     "description": "NUKED",            
     "color": 0xFF5733,      
     "fields": [
-        {"name": "@everyone", "value": "WIZZED BY RAJ JIJA", "inline": False},     
-        {"name": "@everyone", "value": "NUKED BY RAJ DXDDY", "inline": False},
-        {"name": "@everyone", "value": "NUKED BY RAJ DXDDY", "inline": False},    
+        {"name": "@everyone", "value": "WIZZED BY NOCTYX", "inline": False},     
+        {"name": "@everyone", "value": "NUKED BY RAGE", "inline": False},
+        {"name": "@everyone", "value": "NUKED BY NOCTYX DXDDY", "inline": False},    
     ],
-        "footer": "NUKED BY RAJ DXDDY",     
+        "footer": "NUKED BY NOCTYX DXDDY",     
 }
 
 BOT_PRESENCE = {
@@ -44,5 +44,5 @@ BOT_PRESENCE = {
    "invisible_mode": False,
    "Enable_activity": True,
    "Activity_type": "Listening",
-   "Activity_name": "RUNNING By RAJ DXDDY </>"
+   "Activity_name": "RUNNING By NOCTYX DXDDY </>"
 }
