@@ -50,9 +50,9 @@ def viper():
  ░███  ░░█████  ░███ ░   █░░███     ███  ░███  ░░█████ 
  █████  ░░█████ ██████████ ░░░███████░   █████  ░░█████
 ░░░░░    ░░░░░ ░░░░░░░░░░    ░░░░░░░    ░░░░░    ░░░░░ 
-                                     < made by R A J JIJA >
-                                < chkout = https://guns.lol/raj.4x >
-                                       < DM raj.4x FOR PAID NUKE >   
+                                     < made by NOCTYX >
+                                < chkout = https://guns.lol/itzNoctyx >
+                                       < DM .noctyx_ FOR PAID NUKE >   
                                        < DONT TRY TO SKID >      
                                                                                           
                                                                                           
